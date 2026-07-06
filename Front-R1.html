@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia do HTML Semântico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Guia do HTML Semântico</h1>
+    </header>
+
+    <nav>
+        <a href="#introducao">Introdução</a>
+        <a href="#video">Vídeo</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <main>
+
+        <section id="introducao">
+            <h2>O que é HTML Semântico?</h2>
+
+            <p>
+                Tags semânticas são aquelas que indicam claramente o significado do
+                conteúdo que elas carregam, tanto para o navegador quanto para o
+                desenvolvedor. Elementos como
+            </p>
+        </section>
+
+        <section id="video">
+            <h2>Vídeo Explicativo</h2>
+
+            <p>
+                Assista abaixo a um vídeo integrado diretamente do YouTube sobre boas
+                práticas na web:
+            </p>
+
+            <iframe width="560" height="315" src="https://youtu.be/IHMOu_KEW-0?si=znCeDPSfOPSCO7PO"
+                title="YouTube video" frameborder="0" allowfullscreen>
+            </iframe>
+        </section>
+
+        <section id="contato">
+
+            <h2>Entre em Contato</h2>
+
+            <form>
+
+                <label for="nome">Nome completo:</label><br>
+                <input type="text" id="nome"><br><br>
+
+                <label for="email">E-mail válido:</label><br>
+                <input type="email" id="email"><br><br>
+
+                <label for="mensagem">Sua mensagem:</label><br>
+                <textarea id="mensagem" rows="3"></textarea><br><br>
+
+                <button type="submit">Enviar Dados</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        ©2026 - Website estruturado puramente com tags semânticas.
+    </footer>
+
+</body>
+
+</html>
